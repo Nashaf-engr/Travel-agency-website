@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="A premium travel agency website for discovering curated destinations, bespoke tours, and seamless booking experiences."
+  >
+  <title>Azure Escape Travel Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-sprite" aria-hidden="true">
+    <symbol id="icon-tags" viewBox="0 0 24 24"><path fill="currentColor" d="M10.59 2.59A2 2 0 0 1 12 2h6a2 2 0 0 1 2 2v6a2 2 0 0 1-.59 1.41l-7 7a2 2 0 0 1-2.82 0l-7-7a2 2 0 0 1 0-2.82l7-7ZM15.5 7A1.5 1.5 0 1 0 17 8.5 1.5 1.5 0 0 0 15.5 7Zm-3.5-3L5 11l6 6 7-7V4Z"/></symbol>
+    <symbol id="icon-headset" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3a8 8 0 0 0-8 8v5a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H6a6 6 0 1 1 12 0h-2a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h2a3 3 0 0 0 3-3v-5a8 8 0 0 0-8-8Zm-5 10v4a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Zm10 0a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1Z"/></symbol>
+    <symbol id="icon-route" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3a3 3 0 1 0 2.83 4H15a2 2 0 1 1 0 4H9a4 4 0 1 0 0 2h6a4 4 0 1 1 0 8h-.17A3 3 0 1 0 12 19h3a6 6 0 1 0 0-12H8.83A3 3 0 0 0 6 3Zm0 2a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm0 8a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm9 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/></symbol>
+    <symbol id="icon-shield-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5.25 3.44 10.74 8 12 4.56-1.26 8-6.75 8-12V5Zm0 18.9C8.8 19.72 6 15.43 6 11V6.38l6-2.25 6 2.25V11c0 4.43-2.8 8.72-6 9.9Zm2.24-11.76L12 11.38 9.76 9.14a1.59 1.59 0 0 0-2.24 2.24l3.77 3.78a1 1 0 0 0 1.42 0l3.77-3.78a1.59 1.59 0 0 0-2.24-2.24Z"/></symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path fill="currentColor" d="m10.78 5.22-1.56 1.56L13.44 11H4v2h9.44l-4.22 4.22 1.56 1.56L17.66 12Z"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path fill="currentColor" d="m13.22 5.22 6.88 6.78-6.88 6.78-1.56-1.56L15.88 13H6v-2h9.88l-4.22-4.22Z"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M19.95 21a16.9 16.9 0 0 1-7.38-1.8A17.33 17.33 0 0 1 4.8 11.43 16.9 16.9 0 0 1 3 4.05 1 1 0 0 1 4 3h3.55a1 1 0 0 1 1 .86l.51 3.56a1 1 0 0 1-.29.88l-1.6 1.6a13.37 13.37 0 0 0 6.93 6.93l1.6-1.6a1 1 0 0 1 .88-.29l3.56.51a1 1 0 0 1 .86 1V20a1 1 0 0 1-1.05 1Z"/></symbol>
+    <symbol id="icon-envelope" viewBox="0 0 24 24"><path fill="currentColor" d="M4 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2Zm0 2h16v.01L12 12 4 7.01Zm0 10V9.24l7.4 4.63a1 1 0 0 0 1.2 0L20 9.24V17Z"/></symbol>
+    <symbol id="icon-location" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5Z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3Zm10.5 1.5a1 1 0 1 1-1 1 1 1 0 0 1 1-1ZM12 7a5 5 0 1 1-5 5 5 5 0 0 1 5-5Zm0 2a3 3 0 1 0 3 3 3 3 0 0 0-3-3Z"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13 22v-8h3l1-4h-4V8a2 2 0 0 1 2-2h2V2h-3a5 5 0 0 0-5 5v3H6v4h3v8Z"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 3H21l-6.55 7.49L22 21h-5.94l-4.65-6.08L6.1 21H4l7-8-7-10h6.06l4.2 5.53Zm-1.04 16h1.65L9.24 4.89H7.47Z"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M5.5 3A1.5 1.5 0 1 0 7 4.5 1.5 1.5 0 0 0 5.5 3ZM4 8h3v13H4Zm5 0h2.88v1.77h.04A3.16 3.16 0 0 1 14.77 8C18 8 18.6 10.13 18.6 12.9V21h-3v-7.12c0-1.7 0-3.88-2.36-3.88s-2.72 1.85-2.72 3.76V21h-3Z"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path fill="currentColor" d="m6.4 5 5.6 5.6L17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4 6.4 19 5 17.6 10.6 12 5 6.4Z"/></symbol>
+  </svg>
+  <!-- Page loader -->
+  <div class="loader" id="pageLoader" aria-hidden="true">
+    <div class="loader__ring"></div>
+    <p>Preparing your next escape...</p>
+  </div>
+
+  <!-- Floating WhatsApp contact -->
+  <a
+    class="whatsapp-fab"
+    href="https://wa.me/94766373445"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Contact us on WhatsApp"
+  >
+    <svg class="whatsapp-fab__icon" viewBox="0 0 32 32" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M16 3.2C8.95 3.2 3.2 8.94 3.2 16c0 2.24.58 4.42 1.69 6.35L3 28.8l6.62-1.82A12.75 12.75 0 0 0 16 28.8h.01c7.05 0 12.79-5.74 12.79-12.8A12.7 12.7 0 0 0 16 3.2Zm0 23.3h-.01c-1.9 0-3.76-.51-5.4-1.47l-.38-.22-3.92 1.08 1.05-3.82-.25-.4a10.43 10.43 0 0 1-1.62-5.58c0-5.78 4.73-10.49 10.53-10.49 2.8 0 5.43 1.09 7.4 3.08a10.4 10.4 0 0 1 3.08 7.4c0 5.8-4.71 10.52-10.48 10.52Zm5.77-7.86c-.32-.16-1.9-.94-2.19-1.04-.29-.1-.5-.16-.71.16-.2.32-.79 1.03-.96 1.24-.18.2-.35.23-.66.08-.31-.16-1.29-.47-2.45-1.51-.9-.8-1.5-1.79-1.67-2.1-.18-.3-.02-.46.13-.61.14-.14.31-.35.47-.53.16-.18.21-.31.31-.52.1-.2.05-.39-.03-.55-.08-.15-.71-1.72-.98-2.36-.26-.61-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.62s1.13 3.03 1.29 3.24c.16.2 2.21 3.37 5.35 4.73.75.32 1.33.51 1.79.66.75.24 1.43.2 1.97.12.6-.09 1.9-.78 2.17-1.54.27-.76.27-1.4.19-1.54-.08-.13-.29-.2-.61-.36Z"
+      ></path>
+    </svg>
+  </a>
+
+  <!-- Sticky site header -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand">
+        <span class="brand__mark">AE</span>
+        <span class="brand__text">
+          <strong>Azure Escape</strong>
+          <small>Luxury Travel Atelier</small>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Open menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-actions">
+        <div class="nav-menu" id="navMenu">
+          <a href="#home">Home</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#packages">Packages</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+          <span class="theme-toggle__icon" aria-hidden="true"></span>
+        </button>
+        <button class="btn btn--nav" type="button" data-open-booking>Book Now</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero section -->
+    <section class="hero" id="home">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80"
+          alt="Ocean coastline with clear blue water and tropical beach"
+        >
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content container">
+        <div class="hero__eyebrow reveal">Curated journeys across coasts, peaks, and cities</div>
+        <h1 class="reveal reveal-delay-1">Explore the World with Us</h1>
+        <p class="reveal reveal-delay-2">
+          Discover tailored escapes designed for travelers who want effortless planning,
+          exceptional stays, and unforgettable moments in every destination.
+        </p>
+        <div class="hero__actions reveal reveal-delay-3">
+          <button class="btn btn--primary" type="button" data-open-booking>Book Now</button>
+          <a class="btn btn--ghost" href="#destinations">View Destinations</a>
+        </div>
+        <div class="hero__highlights reveal reveal-delay-4">
+          <div>
+            <strong>120+</strong>
+            <span>Luxury tours</span>
+          </div>
+          <div>
+            <strong>35</strong>
+            <span>Countries covered</span>
+          </div>
+          <div>
+            <strong>4.9/5</strong>
+            <span>Guest satisfaction</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro statement -->
+    <section class="section intro-strip">
+      <div class="container intro-strip__grid reveal">
+        <div>
+          <p class="section-tag">Travel beyond templates</p>
+          <h2>Designed like a private concierge, delivered with the speed of a modern studio.</h2>
+        </div>
+        <p>
+          From sunrise yacht breakfasts to mountain lodge retreats, every itinerary is built
+          around comfort, discovery, and the kind of detail that turns a trip into a story worth retelling.
+        </p>
+      </div>
+    </section>
+
+    <!-- Popular destinations -->
+    <section class="section destinations" id="destinations">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Popular Destinations</p>
+          <h2>Choose your next postcard-perfect horizon.</h2>
+        </div>
+
+        <div class="destinations__grid">
+          <article class="destination-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+              alt="Mountain lake surrounded by forest and alpine peaks"
+            >
+            <div class="destination-card__content">
+              <h3>Swiss Alps</h3>
+              <p>Scenic rail journeys, glacier viewpoints, and luxury chalet stays in the heart of the mountains.</p>
+            </div>
+          </article>
+
+          <article class="destination-card reveal reveal-delay-1">
+            <img
+              src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80"
+              alt="Tropical island beach with turquoise water"
+            >
+            <div class="destination-card__content">
+              <h3>Maldives</h3>
+              <p>Private overwater villas, sunset cruises, and crystal-clear lagoons made for slow living.</p>
+            </div>
+          </article>
+
+          <article class="destination-card reveal reveal-delay-2">
+            <img
+              src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=80"
+              alt="Aerial city skyline at sunset"
+            >
+            <div class="destination-card__content">
+              <h3>New York City</h3>
+              <p>Iconic skyline views, rooftop dining, and cultural experiences curated for city lovers.</p>
+            </div>
+          </article>
+
+          <article class="destination-card reveal reveal-delay-3">
+            <img
+              src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=80"
+              alt="Historic coastal city with warm architectural tones"
+            >
+            <div class="destination-card__content">
+              <h3>Santorini</h3>
+              <p>Cliffside suites, Aegean sunsets, and intimate island routes with local culinary highlights.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Travel packages -->
+    <section class="section packages" id="packages">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Travel Packages</p>
+          <h2>Flexible packages for every style of explorer.</h2>
+        </div>
+
+        <div class="packages__grid">
+          <article class="package-card reveal">
+            <p class="package-card__tier">Explorer</p>
+            <h3>Weekend Escape</h3>
+            <div class="package-card__price">$799</div>
+            <ul>
+              <li>2 nights in a boutique hotel</li>
+              <li>Airport transfers included</li>
+              <li>Guided city highlights tour</li>
+              <li>Breakfast for two</li>
+            </ul>
+            <button class="btn btn--secondary" type="button" data-open-booking>Choose Plan</button>
+          </article>
+
+          <article class="package-card package-card--featured reveal reveal-delay-1">
+            <p class="package-card__tier">Signature</p>
+            <h3>Luxury Seaside</h3>
+            <div class="package-card__price">$1,899</div>
+            <ul>
+              <li>5 nights in a premium beachfront resort</li>
+              <li>Private dinner by the water</li>
+              <li>Wellness spa experience</li>
+              <li>Personal travel concierge</li>
+            </ul>
+            <button class="btn btn--primary" type="button" data-open-booking>Most Popular</button>
+          </article>
+
+          <article class="package-card reveal reveal-delay-2">
+            <p class="package-card__tier">Adventure</p>
+            <h3>Mountain Discovery</h3>
+            <div class="package-card__price">$1,299</div>
+            <ul>
+              <li>4 nights in a scenic lodge</li>
+              <li>Hiking and nature excursions</li>
+              <li>Photography guide session</li>
+              <li>All local transport included</li>
+            </ul>
+            <button class="btn btn--secondary" type="button" data-open-booking>Choose Plan</button>
+          </article>
+
+          <article class="package-card reveal reveal-delay-3">
+            <p class="package-card__tier">Elite</p>
+            <h3>World Class Grand Tour</h3>
+            <div class="package-card__price">$3,499</div>
+            <ul>
+              <li>10 nights across two destinations</li>
+              <li>First-class internal transfers</li>
+              <li>Custom daily itinerary</li>
+              <li>VIP support before and during travel</li>
+            </ul>
+            <button class="btn btn--secondary" type="button" data-open-booking>Choose Plan</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section class="section features">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Why Choose Us</p>
+          <h2>Thoughtful service at every step of the journey.</h2>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-item reveal">
+            <svg class="feature-item__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tags"></use></svg>
+            <h3>Best Price Guarantee</h3>
+            <p>Premium experiences negotiated at rates that keep luxury within reach.</p>
+          </article>
+          <article class="feature-item reveal reveal-delay-1">
+            <svg class="feature-item__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-headset"></use></svg>
+            <h3>24/7 Support</h3>
+            <p>Real people on standby whenever flights change, weather shifts, or plans evolve.</p>
+          </article>
+          <article class="feature-item reveal reveal-delay-2">
+            <svg class="feature-item__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-route"></use></svg>
+            <h3>Custom Tours</h3>
+            <p>Every itinerary is shaped around your pace, interests, and preferred style of travel.</p>
+          </article>
+          <article class="feature-item reveal reveal-delay-3">
+            <svg class="feature-item__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-shield-heart"></use></svg>
+            <h3>Trusted Partners</h3>
+            <p>Curated hotels, guides, and transport providers chosen for quality and consistency.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About section -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img
+            src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1100&q=80"
+            alt="Travelers enjoying a scenic viewpoint above the ocean"
+          >
+        </div>
+        <div class="about__content reveal reveal-delay-1">
+          <p class="section-tag">About Us</p>
+          <h2>We turn travel planning into something calm, exciting, and deeply personal.</h2>
+          <p>
+            Azure Escape began with a simple idea: the best trips should feel effortless long before
+            you arrive. Our team blends destination knowledge, hospitality expertise, and design-led
+            planning to create journeys that feel as good as they look.
+          </p>
+          <p>
+            Whether you're booking a romantic island stay, a family adventure, or a multi-city escape,
+            we build every step around comfort, clarity, and memorable detail.
+          </p>
+          <a class="btn btn--secondary" href="#contact">Talk to a Travel Expert</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials slider -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-tag">Testimonials</p>
+          <h2>What our travelers remember most.</h2>
+        </div>
+
+        <div class="testimonial-slider reveal" aria-live="polite">
+          <button class="slider-btn" id="prevTestimonial" type="button" aria-label="Previous testimonial">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow-left"></use></svg>
+          </button>
+
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card is-active">
+              <img src="https://i.pravatar.cc/120?img=32" alt="Portrait of Sophia Carter">
+              <p>
+                “Every detail was beautifully handled, from our airport transfer to the private
+                dinner setup in Santorini. It felt seamless and truly premium.”
+              </p>
+              <h3>Sophia Carter</h3>
+              <span>London, UK</span>
+            </article>
+
+            <article class="testimonial-card">
+              <img src="https://i.pravatar.cc/120?img=14" alt="Portrait of Daniel Reed">
+              <p>
+                “We wanted adventure without the stress of planning. Azure Escape built an itinerary
+                that balanced hikes, scenic stays, and enough time to actually enjoy it all.”
+              </p>
+              <h3>Daniel Reed</h3>
+              <span>Toronto, Canada</span>
+            </article>
+
+            <article class="testimonial-card">
+              <img src="https://i.pravatar.cc/120?img=47" alt="Portrait of Maya Fernandez">
+              <p>
+                “The team understood exactly what kind of trip we wanted. The hotels, city guides,
+                and support were all excellent from start to finish.”
+              </p>
+              <h3>Maya Fernandez</h3>
+              <span>Dubai, UAE</span>
+            </article>
+          </div>
+
+          <button class="slider-btn" id="nextTestimonial" type="button" aria-label="Next testimonial">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact section -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__form-wrap reveal">
+          <p class="section-tag">Contact Us</p>
+          <h2>Start planning the trip you have in mind.</h2>
+          <form class="contact-form" id="contactForm" novalidate>
+            <label>
+              <span>Name</span>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us about your dream destination" required></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">Send Message</button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="contact__info reveal reveal-delay-1">
+          <div class="contact-card">
+            <h3>Visit or Call</h3>
+            <p><svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-phone"></use></svg> +1 (555) 987-6543</p>
+            <p><svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-envelope"></use></svg> hello@azureescape.com</p>
+            <p><svg class="contact-card__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-location"></use></svg> 245 Ocean Avenue, Miami, FL</p>
+          </div>
+          <div class="map-wrap">
+            <iframe
+              title="Azure Escape office location"
+              src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d46618.71588229728!2d81.72011541993598!3d7.6645290646620525!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2slk!4v1776304671026!5m2!1sen!2slk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <a href="#home" class="brand brand--footer">
+          <span class="brand__mark">AE</span>
+          <span class="brand__text">
+            <strong>Azure Escape</strong>
+            <small>Luxury Travel Atelier</small>
+          </span>
+        </a>
+        <p class="footer__copy">
+          Crafted for travelers who want premium experiences, exceptional service, and itineraries with personality.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#destinations">Destinations</a>
+          <a href="#packages">Packages</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-instagram"></use></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-facebook"></use></svg></a>
+          <a href="#" aria-label="X"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-x"></use></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-linkedin"></use></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Azure Escape Travel Agency. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Booking modal -->
+  <div class="booking-modal" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <div class="booking-modal__backdrop" data-close-booking></div>
+    <div class="booking-modal__panel">
+      <button class="booking-modal__close" type="button" aria-label="Close booking modal" data-close-booking>
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+      <p class="section-tag">Quick Booking</p>
+      <h2 id="bookingTitle">Reserve a planning call</h2>
+      <p>
+        Share your destination ideas and travel dates. We’ll reach out with a tailored proposal and availability.
+      </p>
+      <form class="booking-form" id="bookingForm" novalidate>
+        <input type="text" name="fullName" placeholder="Full name" required>
+        <input type="email" name="bookingEmail" placeholder="Email address" required>
+        <input type="text" name="destination" placeholder="Preferred destination" required>
+        <input type="date" name="travelDate" required>
+        <button class="btn btn--primary" type="submit">Request Booking</button>
+        <p class="form-status" id="bookingStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
